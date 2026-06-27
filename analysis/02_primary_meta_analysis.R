@@ -178,7 +178,7 @@ message(sprintf("Loaded %d standardized effects across %d techniques",
 
 all_summaries <- list()
 for (tid in survivor_techniques) {
-  scale <- if (any(effects$es_standardized_metric == "log-odds-ratio" &
+  scale <- if (any(effects$es_metric_class == "logor" &
                   effects$technique_taxonomy_id == tid)) "logor" else "g"
   pr <- if (scale == "logor") prior_logor else prior_g
   fit <- tryCatch(fit_one(tid, effects, pr, scale),
