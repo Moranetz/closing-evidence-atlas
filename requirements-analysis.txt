@@ -1,0 +1,9 @@
+# Phase 3 production analysis environment (Deviation 006).
+# The pre-registered stack is R + brms + cmdstanr; these are the equivalents
+# actually used by analysis/02_primary_meta_analysis.py.
+numpyro==0.21.0
+jax==0.11.1
+arviz==1.3.0
+numpy==2.5.2
+scipy==1.18.1
+pandas==3.0.5

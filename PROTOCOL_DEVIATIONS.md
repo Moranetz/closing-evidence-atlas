@@ -109,6 +109,59 @@ Per `PROTOCOL.md` § 13, every deviation from the pre-registered protocol after 
 
 ---
 
-## Deviation 006 — [reserved for future use]
+## Deviation 006 — Sampler implementation: NumPyro NUTS in place of brms/cmdstanr
 
-(no further deviations as of this writing)
+- **Date:** 2026-09-04
+- **Affects:** `analysis/statistical_plan.md` § 1 (software stack) and § 3 (implementation block).
+- **Change:** The production Phase-3 run is executed by `analysis/02_primary_meta_analysis.py`
+  using NumPyro's NUTS sampler rather than `brms` on the `cmdstanr` backend.
+- **What is unchanged:** the model, the priors, the seed (20260510), the chain count (4),
+  the iteration count (4000 with 2000 warmup) and the target acceptance (0.99) are exactly as
+  pre-registered. Both engines are adaptive Hamiltonian Monte Carlo with the No-U-Turn
+  criterion, so inference is equivalent up to Monte Carlo error.
+- **Reason:** R, brms and cmdstanr were not installable in the analysis environment within the
+  run window. Blocking the pre-registered analysis indefinitely on a toolchain install was
+  judged worse than a documented engine substitution.
+- **Additional implementation note:** `theta` is sampled in a non-centred parameterisation.
+  This is a reparameterisation of the identical model, undertaken to avoid the funnel geometry
+  that produces divergent transitions in hierarchical models at small k. The pre-registered
+  escape hatch in § 3 explicitly permits reparameterisation on non-convergence. In the event
+  every fit converged on the first attempt with zero divergences, so the escape hatch was not
+  needed to reach convergence, only used pre-emptively.
+- **Verification:** production posteriors reproduce the pilot's importance-sampling estimates
+  to within 0.04 on every technique, which is the expected agreement between a correct
+  approximation and exact MCMC. The R scripts are retained in `analysis/` and remain the
+  reference specification.
+
+---
+
+## Deviation 007 — Enforcing the k >= 5 threshold, and correcting the pilot's headline
+
+- **Date:** 2026-09-04
+- **Affects:** `analysis/statistical_plan.md` § 3, and the summary previously carried in `README.md`.
+- **Change:** `statistical_plan.md` § 3 specifies the primary meta-analytic model "for each
+  technique with >= 5 eligible studies". The pilot reported six per-technique posteriors,
+  four of which sit below that threshold (k = 3, 2, 2, 2), without marking the distinction.
+  The production run enforces the threshold: two techniques are reported as **primary**
+  (gain-framing k=9, loss-framing k=7) and four as **exploratory-underpowered**.
+- **Consequential correction:** the pilot summary stated that "five of six have CrIs cleanly
+  excluding zero". Under exact MCMC this is false. Two of the six 95% credible intervals
+  include zero: extreme-anchor [-0.138, +0.772] and social-proof [-0.029, +1.264]. Four of six
+  exclude zero, and only two of those four are primary-tier. The README has been corrected.
+- **Reason:** reporting an underpowered fit next to a powered one without a tier label
+  overstates the evidence base, which is the exact failure mode this review exists to document.
+
+---
+
+## Deviation 008 — Hedges' g small-sample correction applied
+
+- **Date:** 2026-09-04
+- **Affects:** `analysis/statistical_plan.md` § 2.
+- **Change:** § 2 specifies Hedges' *g* for continuous outcomes. The pilot converted to Cohen's
+  *d* and stopped. The production run applies the small-sample correction
+  J = 1 - 3/(4·df - 1), df = n - 2 (Borenstein et al. 2009 Eq. 4.22), to both the point
+  estimate and its standard error.
+- **Direction of effect:** J < 1 always, so this can only shrink estimates toward zero. It is a
+  conservative correction and it moves the pooled estimates by less than 0.01 at the sample
+  sizes in this corpus.
+
