@@ -193,7 +193,7 @@ def approximate_d(r: dict) -> tuple[float | None, float | None]:
         se = se_log_or * math.sqrt(3.0) / math.pi
         return d, se
 
-    if "standardized-beta" in metric or "beta" in metric and "unstand" not in metric:
+    if "beta" in metric and "unstand" not in metric:
         # β as standardized regression coefficient; t-value reported may give r
         # Rough: treat β as approximation to r, then convert r → d
         r_val = v

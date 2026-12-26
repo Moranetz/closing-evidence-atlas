@@ -35,7 +35,7 @@ raw <- read_csv(input_path, show_col_types = FALSE)
 # real Phase 2 will need per-row conversion logic. The skeleton:
 
 raw_std <- raw %>%
-  filter(!str_detect(rob_notes, "STAGE-2 EXCLUDE")) %>%
+  filter(is.na(rob_notes) | !str_detect(rob_notes, "STAGE-2 EXCLUDE")) %>%
   rowwise() %>%
   mutate(
     es_metric_class = case_when(
