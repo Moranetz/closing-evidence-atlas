@@ -1,6 +1,6 @@
 # Phase 1.5 Accessibility Report — Stage-1 Included Records OA Status
 
-Auto-generated from `scripts/fetch_oa_status.py`. Determines which Stage-1 included records are open-access and therefore accessible for autonomous Phase 1.5 (full-text screening) and Phase 2 (extraction) without paywall navigation.
+Auto-generated from `scripts/fetch_oa_status.py`. Determines which Stage-1 included records are open-access and therefore accessible for Phase 1.5 (full-text screening) and Phase 2 (extraction) without paywall navigation.
 
 ## Headline numbers
 
@@ -33,11 +33,11 @@ Auto-generated from `scripts/fetch_oa_status.py`. Determines which Stage-1 inclu
 
 ## Implications for Phase 1.5 + Phase 2
 
-- **141 records** have a retrievable PDF URL and can be screened/extracted autonomously without external credentials.
-- Remaining records require either (a) institutional library access by Mel, (b) author-correspondence requests, or (c) deferral with documented coverage caveat.
+- **141 records** have a retrievable PDF URL and can be screened and extracted without a library login.
+- Remaining records require either (a) institutional library access, (b) author-correspondence requests, or (c) deferral with documented coverage caveat.
 
 ## Next-session entry point
 
-- Phase 1.5 full-text screening can begin autonomously on the OA-PDF subset.
+- Phase 1.5 full-text screening can begin on the OA-PDF subset.
 - Closed-access records can be screened on title + abstract + extracted-effect-size-from-metadata as a fallback, but full RoB assessment requires full text.
 - Final preprint reports the OA-accessibility breakdown transparently as a methodological detail.

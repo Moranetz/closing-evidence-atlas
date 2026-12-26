@@ -1,3 +1,5 @@
+> **Draft. Never submitted to OSF.** The study was not pre-registered. See the limitations in the README.
+
 # OSF Registries — Standard Pre-Registration
 
 This file contains the pre-registered protocol of the Closing Evidence Atlas formatted to the [OSF Standard Pre-Registration template](https://osf.io/registries). The same content lives in `PROTOCOL.md` in academic narrative; this version is structured for direct paste into the OSF web form.

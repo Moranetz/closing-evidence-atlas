@@ -72,7 +72,7 @@ def main() -> int:
     )
     out.append("")
     out.append("Records the verbatim execution of `scripts/search_runner.py`. "
-              "All search strings are pre-registered in `search/strategy.md`.")
+              "All search strings are planned in `search/strategy.md`.")
     out.append("")
     # Compute total raw hits from on-disk JSON files (resilient to multi-pass runs)
     total_raw = 0

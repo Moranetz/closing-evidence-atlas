@@ -1,5 +1,7 @@
 # Sensitivity Analysis Pilot
 
+> **The pooled results are withdrawn, December 2026.** Do not cite the effect sizes on this page, including gain framing (0.35) and loss framing (0.32). All seven loss-framing effects are the same seven numbers used for gain framing. Those studies compare the two against each other, so both can't win. The code also drops the direction of F and t results, which makes them positive whichever side won. In a simulation with no real effect, that method reported one about half the time. See Deviation 011 and `scripts/check_directions.py`.
+
 Re-running the Phase 3 pilot posterior with specific records dropped, to check robustness of per-technique posteriors to methodologically-questionable inputs.
 
 All analyses use the same importance-sampling Bayesian pipeline as `pilot_meta_analysis.py`. Stdlib only; not a Stan-MCMC equivalent — the final preprint uses `analysis/05_sensitivity.R` with brms.
@@ -44,7 +46,7 @@ For each technique, drop the record with the largest absolute Cohen's d and reco
 
 ## Honest interpretation
 
-Per the pre-registered protocol, **sensitivity-stable** is defined as: posterior μ shift |Δμ| ≤ 0.10 AND P(μ>0) remains > 0.95 under all sensitivity moves. Read the deltas above against this threshold.
+Per the protocol, **sensitivity-stable** is defined as: posterior μ shift |Δμ| ≤ 0.10 AND P(μ>0) remains > 0.95 under all sensitivity moves. Read the deltas above against this threshold.
 
 Sensitivity moves that exceed Δμ=0.10 OR reduce P(μ>0) below 0.95 are flagged for explicit treatment in the preprint's limitations section.
 

@@ -1,12 +1,14 @@
 # Phase 3 production run — results
 
+> **The pooled results are withdrawn, December 2026.** Do not cite the effect sizes on this page, including gain framing (0.35) and loss framing (0.32). All seven loss-framing effects are the same seven numbers used for gain framing. Those studies compare the two against each other, so both can't win. The code also drops the direction of F and t results, which makes them positive whichever side won. In a simulation with no real effect, that method reported one about half the time. See Deviation 011 and `scripts/check_directions.py`.
+
 **Run date:** 2026-09-04 · **Engine:** NumPyro NUTS, 4 chains × 4000 iterations (2000 warmup), seed 20260510, target acceptance 0.99 · **Script:** `analysis/02_primary_meta_analysis.py` · **Deviations:** 006, 007, 008
 
 This supersedes the pilot importance-sampling estimates in `results/pilot_posterior_summaries.csv`. Those were labelled a rough approximation by their own docstring. These are exact MCMC.
 
 ---
 
-## What cleared the pre-registered bar
+## What cleared the planned bar
 
 `analysis/statistical_plan.md` § 3 sets the primary model at **k ≥ 5 eligible studies**. Out of 39 named techniques in the taxonomy, **two** reach it.
 
@@ -53,7 +55,7 @@ Zero divergences across all six fits. Per-technique diagnostics are in `results/
 
 ## The number that actually matters
 
-39 techniques entered the taxonomy. 15 have no peer-reviewed empirical study behind them at all. Of the remainder, exactly **two** have enough extracted evidence to support a primary meta-analysis under the pre-registered threshold, and both of them are message-framing effects at roughly g ≈ 0.33.
+39 techniques entered the taxonomy. 15 have no peer-reviewed empirical study behind them at all. Of the remainder, exactly **two** have enough extracted evidence to support a primary meta-analysis under the planned threshold, and both of them are message-framing effects at roughly g ≈ 0.33.
 
 Neither is a closing technique in the sense the sales-training industry sells one. The two survivors are decisions about how to word a message, and their effect is about a third of a standard deviation.
 

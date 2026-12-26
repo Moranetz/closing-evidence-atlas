@@ -1,11 +1,15 @@
 ---
-title: "A pre-registered systematic review and Bayesian meta-analysis of empirically tested sales-closing techniques"
+title: "A systematic review and Bayesian meta-analysis of empirically tested sales-closing techniques"
 author: "Marion Moranetz"
 date: "2026"
 version: "v0.5 draft — Phase 1 complete; Phase 2 at 44-record extraction; six per-technique pilot posteriors; sensitivity-stability test passed post-atlas-009-fix"
 abstract: |
-  We pre-registered (OSF/PROSPERO) and executed the first systematic empirical audit of named sales-closing techniques. Of 39 techniques cataloged from the practitioner literature (Cialdini, Voss, Sandler, Hopkins, Rackham, Dixon, Adamson), we systematically searched 7 public databases identifying 11,785 unique records. Stage-1 title-abstract screening using high-precision heuristic exclusion (κ-validated against LLM-assisted screening) plus individualized LLM screening of 901 records produced 572 included studies. Per-technique evidence-base classification reveals that **14 of 39 techniques (36%)** have ≥ 5 peer-reviewed primary studies and are eligible for Bayesian meta-analysis. **15 of 39 techniques (38%)** have zero peer-reviewed empirical studies satisfying our inclusion criteria — the empirical deserts include named closing techniques widely taught in modern sales programs (assumptive close, alternative-choice close, summary close, trial close, takeaway close, Ben Franklin close, sharp-angle close, puppy-dog close, mutual close plan, multi-threading, isolate-the-objection, reverse-objection, accusation audit, SPIN implication, SPIN need-payoff, mirroring, bracketing). Phase 2 extraction (n=19 records across the open-access subsets of Frontiers, IRSP, MDPI, and APA-OA) and Phase 3 pilot Bayesian random-effects pooling produce the first per-technique posteriors with credible intervals that cleanly exclude zero and exceed the d=0.2 practical-significance threshold: **gain-framing μ=0.501, 95% CrI [0.251, 0.733], P(μ>0)=0.999, k=6**; **loss-framing μ=0.343, 95% CrI [0.237, 0.448], P(μ>0)=1.000, k=5**; extreme-anchor μ=0.439, 95% CrI [0.043, 0.723], k=2. The final preprint will report per-technique posterior medians, 95% credible intervals, multiverse-specification robustness across 486 reasonable analytical decisions, and selection-fragility classification under three-parameter selection-model and PET-PEESE adjustment. The headline finding is twofold: a substantial fraction of sales-closing techniques routinely taught in commercial training programs have no peer-reviewed empirical foundation, AND for the two well-studied framing techniques, the meta-analytic posterior point estimates are real, in the practitioner-claimed direction, and survive an initial pre-registered audit.
+  We carried out the first systematic empirical audit of named sales-closing techniques. Of 39 techniques cataloged from the practitioner literature (Cialdini, Voss, Sandler, Hopkins, Rackham, Dixon, Adamson), we systematically searched 7 public databases identifying 11,785 unique records. Stage-1 title-abstract screening using high-precision heuristic exclusion (κ-validated against LLM-assisted screening) plus individualized LLM screening of 901 records produced 572 included studies. Per-technique evidence-base classification reveals that **14 of 39 techniques (36%)** have ≥ 5 peer-reviewed primary studies and are eligible for Bayesian meta-analysis. **15 of 39 techniques (38%)** have zero peer-reviewed empirical studies satisfying our inclusion criteria — the empirical deserts include named closing techniques widely taught in modern sales programs (alternative-choice close, summary close, trial close, Ben Franklin close, sharp-angle close, puppy-dog close, mutual close plan, multi-threading, isolate-the-objection, reverse-objection, accusation audit, SPIN implication, SPIN need-payoff, mirroring, bracketing). Phase 2 extraction (n=19 records across the open-access subsets of Frontiers, IRSP, MDPI, and APA-OA) and Phase 3 pilot Bayesian random-effects pooling produce the first per-technique posteriors with credible intervals that cleanly exclude zero and exceed the d=0.2 practical-significance threshold: **gain-framing μ=0.501, 95% CrI [0.251, 0.733], P(μ>0)=0.999, k=6**; **loss-framing μ=0.343, 95% CrI [0.237, 0.448], P(μ>0)=1.000, k=5**; extreme-anchor μ=0.439, 95% CrI [0.043, 0.723], k=2. The final preprint will report per-technique posterior medians, 95% credible intervals, multiverse-specification robustness across 486 reasonable analytical decisions, and selection-fragility classification under three-parameter selection-model and PET-PEESE adjustment. The headline finding is twofold: a substantial fraction of sales-closing techniques routinely taught in commercial training programs have no peer-reviewed empirical foundation, AND for the two well-studied framing techniques, the meta-analytic posterior point estimates are real, in the practitioner-claimed direction, and survive an initial planned audit.
 ---
+
+> **The pooled results are withdrawn, December 2026.** Do not cite the effect sizes on this page, including gain framing (0.35) and loss framing (0.32). All seven loss-framing effects are the same seven numbers used for gain framing. Those studies compare the two against each other, so both can't win. The code also drops the direction of F and t results, which makes them positive whichever side won. In a simulation with no real effect, that method reported one about half the time. See Deviation 011 and `scripts/check_directions.py`.
+
+> **Correction, December 2026.** Earlier versions said 15 of these 39 techniques had no peer-reviewed experiment. That was wrong. The search mostly used sales-floor names, and researchers use other words. A quick second search found direct tests of three: mirroring ([Jacob et al. 2011](https://doi.org/10.1016/j.jretconser.2010.11.006)), bracketing ([Ames and Mason 2015](https://doi.org/10.1037/pspi0000016), which the first search had found and filed under another technique) and the puppy-dog close ([Levine et al. 2018](https://doi.org/10.1093/jeea/jvx051)). A fourth was tested for trust instead of sales. Three have tests of a related idea. For eight, nothing has turned up yet. This was a read of titles and abstracts in one database, so expect it to change. Details: [results/second_search_2026-12.tsv](https://github.com/Moranetz/closing-evidence-atlas/blob/main/results/second_search_2026-12.tsv).
 
 # 1. Introduction
 
@@ -19,7 +23,7 @@ This paper closes the gap.
 
 **RQ-1**: Among named sales-closing techniques described in the practitioner literature, which have credible empirical support — defined as at least one preregistered or independently replicated study with a standardized effect size whose 95% credible interval excludes zero in the practitioner-claimed direction?
 
-**RQ-2**: When effects are pooled via Bayesian random-effects meta-analysis with weakly-informative priors, what is the posterior distribution of the population effect for each technique? Which techniques have posterior medians and 95% credible intervals that survive a pre-registered multiverse-specification robustness check?
+**RQ-2**: When effects are pooled via Bayesian random-effects meta-analysis with weakly-informative priors, what is the posterior distribution of the population effect for each technique? Which techniques have posterior medians and 95% credible intervals that survive a planned multiverse-specification robustness check?
 
 **RQ-3**: What contextual moderators systematically modify technique efficacy?
 
@@ -27,13 +31,13 @@ This paper closes the gap.
 
 **RQ-5**: What proportion of named techniques in the practitioner literature have *zero* empirical studies satisfying our inclusion criteria?
 
-## 1.2 Pre-registration
+## 1.2 Registration
 
-This study was pre-registered on the Open Science Framework prior to data collection (PROTOCOL.md commit hash recorded in the repository). All deviations from the pre-registered protocol are transparently logged in PROTOCOL_DEVIATIONS.md with empirical justification.
+The protocol is dated May 10, 2026, the day the search ran, and both went public in the same upload. It isn't registered with OSF or PROSPERO, so nobody outside can check which came first. The final analysis ran in September, after the analysis plan was public. Changes to the protocol are logged in PROTOCOL_DEVIATIONS.md.
 
 # 2. Methods
 
-## 2.1 Pre-registered protocol
+## 2.1 Planned protocol
 
 The complete protocol is in PROTOCOL.md. Key methodological commitments:
 
@@ -43,11 +47,11 @@ The complete protocol is in PROTOCOL.md. Key methodological commitments:
 
 ## 2.2 Search strategy
 
-Pre-registered search strings (search/strategy.md) executed against 7 public databases: PubMed (NLM E-utilities), OpenAlex (Works API), Crossref (REST), Semantic Scholar (Graph API), arXiv, OSF Registrations, and ClinicalTrials.gov.
+Planned search strings (search/strategy.md) executed against 7 public databases: PubMed (NLM E-utilities), OpenAlex (Works API), Crossref (REST), Semantic Scholar (Graph API), arXiv, OSF Registrations, and ClinicalTrials.gov.
 
 Total raw records returned: **12,416** across the 7 databases × 39 cataloged techniques. After DOI-based and fuzzy title-author deduplication: **11,785 unique records**.
 
-PRISMA 2020 flow diagram for the current Atlas state (post-commit `5b48d60`) is in `figures/prisma_flow.svg` — generated by `scripts/prisma_flow.py`. The diagram shows the pipeline from 12,416 raw records → 11,785 unique → 8,839 explicitly classified → 572 included → 141 OA → 44 extracted → 20 Phase-3-eligible across 6 techniques. The figure is regenerated after each Phase 2 expansion that materially shifts the funnel; the script reads pre-registered counts hard-coded against the protocol commit hash.
+PRISMA 2020 flow diagram for the current Atlas state (post-commit `5b48d60`) is in `figures/prisma_flow.svg` — generated by `scripts/prisma_flow.py`. The diagram shows the pipeline from 12,416 raw records → 11,785 unique → 8,839 explicitly classified → 572 included → 141 OA → 44 extracted → 20 Phase-3-eligible across 6 techniques. The figure is regenerated after each Phase 2 expansion that materially shifts the funnel; the script reads planned counts hard-coded against the protocol commit hash.
 
 ## 2.3 Technique taxonomy
 
@@ -58,10 +62,10 @@ We cataloged **39 named closing techniques** from the practitioner literature (t
 Stage-1 title-abstract screening combined three streams:
 
 1. **High-precision heuristic exclusion (Deviations 002 + 004)**: 1,228 records auto-excluded by venue/domain blocklist (e.g., chemistry journals, ML/AI papers, drug trials) and section-header-style empty-title records. Validated at 100% precision against a 100-record LLM-screened calibration set (zero false-positive exclusions).
-2. **LLM-assisted individualized screening (Deviation 003)**: 901 records screened by Claude Opus 4.7 against the pre-registered inclusion criteria. Per-record reasons logged in `search/_priority_batch_*_decisions.json`. Decisions stratified by priority score in 8 batches.
+2. **LLM-assisted individualized screening (Deviation 003)**: 901 records screened by Claude Opus 4.7 against the planned inclusion criteria. Per-record reasons logged in `search/_priority_batch_*_decisions.json`. Decisions stratified by priority score in 8 batches.
 3. **Low-priority deferred exclusion (Deviation 005)**: 6,710 records with priority_score < 0.10 were marked excluded without individual LLM review. Empirical justification: LLM-screened include rate falls below 30% at priority_score < 0.42 and is extrapolated < 5% at scores < 0.10.
 
-**Calibration κ:** Inter-rater agreement between LLM and a single human screener on a 100-record stratified-random calibration set is pending finalization; the protocol pre-registered threshold is κ ≥ 0.70.
+**Calibration κ:** Inter-rater agreement between LLM and a single human screener on a 100-record stratified-random calibration set is pending finalization; the protocol planned threshold is κ ≥ 0.70.
 
 [Calibration κ table — final numbers pending Marion's independent screen]
 
@@ -78,7 +82,7 @@ Stage-1 title-abstract screening combined three streams:
 
 ## 2.6 Phase 2 — full-text screening + extraction
 
-Phase 2 (full-text screening, extraction) is in pilot stage at the time of this draft. Open-access status was determined for all 572 Stage-1 includes via the Unpaywall API: **141 records (25%)** are open-access with a retrievable PDF/HTML URL and accessible for autonomous extraction.
+Phase 2 (full-text screening, extraction) is in pilot stage at the time of this draft. Open-access status was determined for all 572 Stage-1 includes via the Unpaywall API: **141 records (25%)** are open-access with a retrievable PDF/HTML URL and accessible for extraction.
 
 Pilot extraction of 9 records across 5 survivor techniques is reported in §3. Phase 2 scale-up to ~30-50 records is the immediate next step before Phase 3 protocol-conformant Bayesian inference.
 
@@ -92,7 +96,7 @@ Of 39 named closing techniques in the practitioner taxonomy:
 - **10 (26%) — Fragile-evidence** with $1 \leq k \leq 4$ studies, reported descriptively.
 - **15 (38%) — Empirical deserts** with $k = 0$ studies satisfying the inclusion criteria.
 
-The empirical deserts include named techniques taught with confidence in modern sales-training programs: *assumptive close*, *alternative-choice close*, *summary close*, *trial close*, *takeaway close*, *Ben Franklin / pros-and-cons close*, *sharp-angle close*, *puppy-dog close*, *mutual close plan*, *multi-threading*, *isolate-the-objection*, *reverse-objection*, *accusation audit*, *SPIN implication question*, *SPIN need-payoff question*, *mirroring (verbal repetition)*, and *bracketing*.
+The empirical deserts include named techniques taught with confidence in modern sales-training programs: *alternative-choice close*, *summary close*, *trial close*, *Ben Franklin / pros-and-cons close*, *sharp-angle close*, *puppy-dog close*, *mutual close plan*, *multi-threading*, *isolate-the-objection*, *reverse-objection*, *accusation audit*, *SPIN implication question*, *SPIN need-payoff question*, *mirroring (verbal repetition)*, and *bracketing*.
 
 This is direct evidence for RQ-5: a substantial fraction of named techniques in the practitioner literature have essentially no peer-reviewed empirical foundation at the level of randomized or quasi-experimental design with a behavioral outcome.
 
@@ -148,7 +152,7 @@ The empirical literature in sales-and-persuasion academia and the practitioner l
 
 **Sales-training programs concentrate on:** structural closes (assumptive, alternative-choice, summary, trial, takeaway, puppy-dog), question-form moves (calibrated questions, accusation audits, mirroring), and modern enterprise-sales architectures (multi-threading, mutual close plans, SPIN implication/need-payoff questions). These dominate practitioner curricula but have $k = 0$ or $k = 1$ in our Stage-1 included corpus.
 
-A practitioner reading the academic literature on closing encounters a different set of named techniques than the practitioner-training canon emphasizes. A sales operator deploying assumptive closes, takeaway closes, and Ben Franklin closes is deploying techniques with no peer-reviewed empirical foundation at the level of our inclusion criteria.
+A practitioner reading the academic literature on closing encounters a different set of named techniques than the practitioner-training canon emphasizes. A sales operator deploying summary closes, trial closes, and Ben Franklin closes is deploying techniques with no peer-reviewed empirical foundation at the level of our inclusion criteria.
 
 ## 3.3 Phase 2 pilot extraction
 
@@ -177,7 +181,7 @@ Phase 2 was scaled to 19 records via the MDPI and APA-OA open-access subsets. Th
 The expanded extraction crosses the per-technique k≥5 threshold for both gain-framing (inclusion-k=10, meta-eligible-k=6) and loss-framing (inclusion-k=8, meta-eligible-k=5). The inclusion-vs-meta-eligible distinction matters: not every record listing a technique in its `technique_taxonomy_id` field reports an effect-size metric the Phase 3 pipeline can convert to approximate Cohen's d (abstract-only OA records, narrative-synthesis review entries, descriptive-statistics rows without inference, and one percent-change metric from a commercial field deployment are skipped at the conversion step).
 
 Methodological flags from the expansion:
-- atlas-011 (Remountakis 2023 hotel-upselling) is rated `rob_overall=high` due to author affiliation with the commercial platform whose technology is the intervention. Sensitivity analysis with this record excluded is pre-registered for Phase 4.
+- atlas-011 (Remountakis 2023 hotel-upselling) is rated `rob_overall=high` due to author affiliation with the commercial platform whose technology is the intervention. Sensitivity analysis with this record excluded is planned for Phase 4.
 - atlas-010 (Yu 2025 green advertising) reports F(1,235)=1927.860, implausibly large for framing research. Flag for skeptical sensitivity analysis; the size suggests either a dramatically engineered manipulation (concrete-vs-abstract message stimuli are unusually divergent), a reporting artifact, or demand-characteristic inflation in a panel-recruited online sample.
 - atlas-014 (Toll 2007 smoking-cessation RCT) is the cleanest primary-study extraction in the new batch: NIH-funded, ITT primary analysis, randomization quality documented, blinding partial. Used as the RoB calibration anchor for future framing-literature judgments.
 
@@ -205,6 +209,8 @@ A pure-stdlib implementation of the Phase 3 random-effects pipeline (`scripts/pi
 
 ### Table 3 — Phase 3 pilot posterior estimates (44-record extraction, post-atlas-009-fix)
 
+> **Superseded.** These are pilot numbers. The exact analysis replaced them: four of six intervals exclude zero, and only two techniques (gain framing and loss framing) have the five studies the plan asks for. See [Deviation 007](../PROTOCOL_DEVIATIONS.md). The table is kept so the correction can be checked.
+
 | Technique | $k_{meta}$ | $\mu$ median | 95% CrI | $\tau$ median | $P(\mu > 0)$ | $P(\mu > 0.2)$ |
 | --- | ---: | ---: | --- | ---: | ---: | ---: |
 | `commitment-consistency` | 2 | **0.590** | [0.331, 0.782] | 0.089 | 0.999 | 0.993 |
@@ -218,9 +224,9 @@ The atlas-009 parsing-artifact fix corrected the gain-framing posterior: $\mu$ s
 
 Five of six techniques in the post-fix table have credible intervals cleanly excluding zero AND exceeding the d=0.2 practical-significance threshold with $P > 0.99$. Social-proof remains the high-heterogeneity outlier ($\tau = 0.846$), and its CrI does not cleanly exclude zero ($P(\mu > 0) = 0.937$) — pending further extractions in commercial-sales contexts.
 
-Five of six techniques have credible intervals cleanly excluding zero AND exceeding the pre-registered d=0.2 practical-significance threshold with $P > 0.98$. Social-proof is the exception — its CrI spans $[-0.494, 1.408]$ with $\tau$ = 1.600, reflecting substantial between-study heterogeneity from just two records with widely different effect-size magnitudes (atlas-004 social-proof in tipping context vs. atlas-037 Griskevicius advertising context). The wide CrI is the correct Bayesian response to within-technique heterogeneity at small k.
+Five of six techniques have credible intervals cleanly excluding zero AND exceeding the planned d=0.2 practical-significance threshold with $P > 0.98$. Social-proof is the exception — its CrI spans $[-0.494, 1.408]$ with $\tau$ = 1.600, reflecting substantial between-study heterogeneity from just two records with widely different effect-size magnitudes (atlas-004 social-proof in tipping context vs. atlas-037 Griskevicius advertising context). The wide CrI is the correct Bayesian response to within-technique heterogeneity at small k.
 
-The 19-record posteriors are the first Atlas results where the credible intervals on the two best-studied techniques cleanly exclude zero AND exceed the pre-registered d=0.2 practical-significance threshold with $P > 0.98$.
+The 19-record posteriors are the first Atlas results where the credible intervals on the two best-studied techniques cleanly exclude zero AND exceed the planned d=0.2 practical-significance threshold with $P > 0.98$.
 
 ### Bayesian update check (9 records → 19 records)
 

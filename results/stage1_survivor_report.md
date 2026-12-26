@@ -1,5 +1,9 @@
 # Stage-1 Survivor Report — Per-Technique Evidence Base
 
+> **The pooled results are withdrawn, December 2026.** Do not cite the effect sizes on this page, including gain framing (0.35) and loss framing (0.32). All seven loss-framing effects are the same seven numbers used for gain framing. Those studies compare the two against each other, so both can't win. The code also drops the direction of F and t results, which makes them positive whichever side won. In a simulation with no real effect, that method reported one about half the time. See Deviation 011 and `scripts/check_directions.py`.
+
+> **Correction, December 2026.** Earlier versions said 15 of these 39 techniques had no peer-reviewed experiment. That was wrong. The search mostly used sales-floor names, and researchers use other words. A quick second search found direct tests of three: mirroring ([Jacob et al. 2011](https://doi.org/10.1016/j.jretconser.2010.11.006)), bracketing ([Ames and Mason 2015](https://doi.org/10.1037/pspi0000016), which the first search had found and filed under another technique) and the puppy-dog close ([Levine et al. 2018](https://doi.org/10.1093/jeea/jvx051)). A fourth was tested for trust instead of sales. Three have tests of a related idea. For eight, nothing has turned up yet. This was a read of titles and abstracts in one database, so expect it to change. Details: [results/second_search_2026-12.tsv](https://github.com/Moranetz/closing-evidence-atlas/blob/main/results/second_search_2026-12.tsv).
+
 Auto-generated from `search/screening_stage1.csv` via `scripts/stage1_technique_summary.py`. Reflects screening state as of 2026-05-10.
 
 ## Headline numbers
@@ -34,7 +38,7 @@ Ranked by include count. These techniques have enough primary literature to proc
 
 ## Fragile-evidence techniques (1-4 Stage-1 includes)
 
-These techniques have some empirical literature but below the pre-registered threshold for meta-analysis. They are reported descriptively in the final preprint with explicit caveats.
+These techniques have some empirical literature but below the planned threshold for meta-analysis. They are reported descriptively in the final preprint with explicit caveats.
 
 | Technique | Cluster | Include | Uncertain | Exclude |
 | --- | --- | ---: | ---: | ---: |
@@ -51,7 +55,7 @@ These techniques have some empirical literature but below the pre-registered thr
 
 ## Empirical deserts (0 Stage-1 includes)
 
-These techniques are named extensively in the practitioner literature (Hopkins, Voss, Sandler, MEDDIC, Challenger Sale) but did not surface in our systematic search of public-databases-only literature. This is direct evidence that they have **no peer-reviewed empirical foundation** at the level of our pre-registered inclusion criteria. Discussed in PROTOCOL.md § 2 RQ-5.
+These techniques are named extensively in the practitioner literature (Hopkins, Voss, Sandler, MEDDIC, Challenger Sale) but did not surface in our systematic search of public-databases-only literature. This is direct evidence that they have **no peer-reviewed empirical foundation** at the level of our planned inclusion criteria. Discussed in PROTOCOL.md § 2 RQ-5.
 
 | Technique | Cluster | Practitioner-claimed mechanism |
 | --- | --- | --- |

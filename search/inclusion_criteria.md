@@ -1,6 +1,6 @@
 # Inclusion / Exclusion Criteria
 
-Operational decision rules for the title-abstract screen and full-text screen of the Closing Evidence Atlas. Pre-registered as part of `PROTOCOL.md` § 4.
+Operational decision rules for the title-abstract screen and full-text screen of the Closing Evidence Atlas. Set out in `PROTOCOL.md` § 4.
 
 These are the rules screeners apply per record. Borderline cases are flagged for consensus; default is *include* at title-abstract stage and *exclude* at full-text stage if the borderline is unresolved (conservative full-text screen).
 

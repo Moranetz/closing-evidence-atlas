@@ -1,6 +1,6 @@
 # Data Extraction Form
 
-This form is the structured instrument used to extract data from each included study. Pre-registered as part of `PROTOCOL.md` § 7.1.
+This form is the structured instrument used to extract data from each included study. Set out in `PROTOCOL.md` § 7.1.
 
 The implementation is a CSV file (`data/extracted_studies.csv`, gitignored until Atlas-G2 sign-off) with one row per study × technique × outcome. A single study testing multiple techniques or outcomes generates multiple rows.
 

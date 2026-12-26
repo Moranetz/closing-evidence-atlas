@@ -223,7 +223,7 @@ def main() -> int:
         '<text x="410" y="860" text-anchor="middle" '
         'font-family="-apple-system, system-ui, sans-serif" '
         'font-size="10" fill="#666">'
-        'Pre-registered systematic review. PROTOCOL.md committed before data inspection. '
+        'Systematic review. '
         'See PROTOCOL_DEVIATIONS.md for transparent deviation log.</text>'
     )
 

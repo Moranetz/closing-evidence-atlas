@@ -4,7 +4,7 @@ Phase 4 sensitivity-analysis pilot — rerun the Phase 3 pilot with specific
 records dropped, to check the robustness of per-technique posteriors to
 methodologically-questionable records.
 
-Pre-registered sensitivity moves to be reported in the final preprint
+Planned sensitivity moves to be reported in the final preprint
 (per PROTOCOL.md § 9.4):
   1. Drop high-RoB records and rerun (gain-framing posterior shift).
   2. Drop records using approximate-only effect-size conversions (e.g., the
@@ -154,7 +154,7 @@ def main() -> int:
     report_lines += [
         "## Honest interpretation",
         "",
-        "Per the pre-registered protocol, **sensitivity-stable** is defined as: posterior μ shift |Δμ| ≤ 0.10 AND P(μ>0) remains > 0.95 under all sensitivity moves. Read the deltas above against this threshold.",
+        "Per the protocol, **sensitivity-stable** is defined as: posterior μ shift |Δμ| ≤ 0.10 AND P(μ>0) remains > 0.95 under all sensitivity moves. Read the deltas above against this threshold.",
         "",
         "Sensitivity moves that exceed Δμ=0.10 OR reduce P(μ>0) below 0.95 are flagged for explicit treatment in the preprint's limitations section.",
         "",

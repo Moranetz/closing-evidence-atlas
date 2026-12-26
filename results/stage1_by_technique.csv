@@ -12,7 +12,7 @@ commitment-consistency,Commitment & consistency,compliance,partially-studied,18,
 authority,Authority cues,social-cue,"partially-studied; central effect well-replicated, but commercial-context studies thinner.",17,6,190,213,8.0,yes,MODEST EVIDENCE
 reciprocity,Reciprocity,social-cue,well-studied,14,19,556,589,2.4,yes,MODEST EVIDENCE
 scarcity,Scarcity,framing,well-studied,13,0,462,475,2.7,yes,MODEST EVIDENCE
-disrupt-then-reframe,Disrupt-then-reframe,compliance,well-studied for original effect; replication concerns (Carpenter 2013),6,0,252,258,2.3,yes,MODEST EVIDENCE
+disrupt-then-reframe,Disrupt-then-reframe,compliance,well-studied; the original label cited the wrong paper (see taxonomy/techniques.md),6,0,252,258,2.3,yes,MODEST EVIDENCE
 anchor-with-range,Range anchor,negotiation-anchor,partially-studied,4,3,222,229,1.7,no,FRAGILE (< 5 studies)
 labeling,Affect labeling,question-form,well-studied (Lieberman 2007 fMRI + replications),4,4,273,281,1.4,no,FRAGILE (< 5 studies)
 liking,Liking / similarity / rapport,social-cue,partially-studied,4,3,73,80,5.0,no,FRAGILE (< 5 studies)

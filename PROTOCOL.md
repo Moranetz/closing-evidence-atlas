@@ -4,11 +4,13 @@
 
 **Authors:** Marion Moranetz (sole author, this draft).
 
-**Date drafted:** 2026-05-10. **Status:** Pre-registration draft v0.2 (after Deviation 001 — public-databases-only restriction; see `PROTOCOL_DEVIATIONS.md`). Not yet posted to OSF; Atlas-G0 implicitly approved at "lets begin" message of 2026-05-10.
+**Date drafted:** 2026-05-10. **Status:** Pre-registration draft v0.2 (after Deviation 001 — public-databases-only restriction; see `PROTOCOL_DEVIATIONS.md`). Not posted to OSF.
 
 **Intended registration platform:** OSF Registries (https://osf.io/registries) — Standard Pre-Registration template.
 
 **Conformance:** PRISMA 2020 reporting guideline; PROSPERO eligibility (will register on PROSPERO concurrent with OSF).
+
+**Note added December 2026.** The protocol is dated May 10, 2026, the day the search ran, and both went public in the same upload. It isn't registered with OSF or PROSPERO, so nobody outside can check which came first. The final analysis ran in September, after the analysis plan was public.
 
 ---
 
@@ -341,14 +343,3 @@ The principal investigator (M. Moranetz) is concurrently applying for sales-adja
 - Allowing the data to determine the survivor list.
 
 The investigator has no financial relationship with any sales-training program, technique author, or proprietary methodology.
-
----
-
-## 15 · Atlas-G0 sign-off requested
-
-Mel reviews this protocol and either:
-- Signs off → I commit it to git, post to OSF, and begin Phase 1 (search execution).
-- Requests changes → I revise per her feedback and resubmit for sign-off.
-- Pauses the project → state preserved; no further work until next signal.
-
-Default if silent: I post a 24-hour notice in the next session and proceed if no further response. (See §4 of the Closer Foundation SERIES_PLAN.)

@@ -1,8 +1,8 @@
 # Closing-Technique Taxonomy v0.1
 
-The pre-registered taxonomy of named sales-closing techniques to be audited in the Closing Evidence Atlas. This list is built from systematic reading of the practitioner literature. It is the **source of truth** for `technique_taxonomy_id` references in the extraction form.
+The planned taxonomy of named sales-closing techniques to be audited in the Closing Evidence Atlas. This list is built from systematic reading of the practitioner literature. It is the **source of truth** for `technique_taxonomy_id` references in the extraction form.
 
-**Status:** v0.1 draft. Pre-registered as part of Atlas-G0. Locked at Atlas-G1; post-G1 additions are explicit deviations logged in `PROTOCOL_DEVIATIONS.md`.
+**Status:** v0.1 draft. Set out in Atlas-G0. Locked at Atlas-G1; post-G1 additions are explicit deviations logged in `PROTOCOL_DEVIATIONS.md`.
 
 ---
 
@@ -68,7 +68,7 @@ Initial-status guesses are recorded for reflexivity; they do not influence inclu
 - **Mechanism (claimed):** unexpected disruption creates micro-confusion; reframe in same breath bypasses critical evaluation.
 - **Direction (claimed):** positive on compliance.
 - **Cluster:** compliance
-- **Empirical status (prior):** well-studied for original effect; replication concerns (Carpenter 2013)
+- **Empirical status (prior):** well-studied (Davis & Knowles 1999; Carpenter & Boster 2009 meta-analysis). Corrected December 2026: this said "replication concerns (Carpenter 2013)", but that paper is about "but you are free"
 
 ---
 
@@ -386,7 +386,7 @@ Initial-status guesses are recorded for reflexivity; they do not influence inclu
 
 ---
 
-## Summary: pre-registered taxonomy size
+## Summary: planned taxonomy size
 
 - **Total cataloged techniques (v0.1):** 35
 - **Cluster distribution:**
@@ -403,7 +403,7 @@ Initial-status guesses are recorded for reflexivity; they do not influence inclu
   - partially-studied: 11
   - untested-in-database: 13
 
-These are pre-registered counts. They will be updated only via the deviation log if Phase 1 surfaces additional named techniques (anticipated; flagged at G1).
+These are planned counts. They will be updated only via the deviation log if Phase 1 surfaces additional named techniques (anticipated; flagged at G1).
 
 ---
 

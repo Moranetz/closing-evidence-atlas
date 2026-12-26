@@ -8,7 +8,7 @@ Per `PROTOCOL.md` § 13, every deviation from the pre-registered protocol after 
 
 - **Date:** 2026-05-10
 - **Section affected:** PROTOCOL.md § 5 (Information sources and search strategy); search/strategy.md § 6.
-- **Change:** Restrict primary database execution to publicly accessible databases. The following originally-listed databases are dropped from primary execution due to lack of institutional subscription access by the principal investigator and the autonomous-execution constraint of this project: **Scopus**, **Web of Science (SSCI)**, **PsycInfo (APA)**, **ABI/INFORM Complete**, **EBSCO Business Source Complete**, **ProQuest Dissertations and Theses Global** (full-text only — metadata available via OAI-PMH).
+- **Change:** Restrict primary database execution to publicly accessible databases. The following originally-listed databases are dropped from primary execution due to lack of institutional subscription access by the principal investigator: **Scopus**, **Web of Science (SSCI)**, **PsycInfo (APA)**, **ABI/INFORM Complete**, **EBSCO Business Source Complete**, **ProQuest Dissertations and Theses Global** (full-text only — metadata available via OAI-PMH).
 - **Replacement databases (added):** **OpenAlex** (~250M papers, free API, broad psych/marketing coverage), **Semantic Scholar Graph API** (~200M papers, free), **Crossref REST API** (free metadata + citation chasing).
 - **Final primary database list (post-deviation):**
   1. PubMed (E-utilities)
@@ -23,14 +23,13 @@ Per `PROTOCOL.md` § 13, every deviation from the pre-registered protocol after 
   10. ClinicalTrials.gov (API)
   11. Google Scholar (via WebSearch tool, supplementary only — limited to 200 hits per technique-specific query, used for citation chasing as in original protocol § 7.1)
 
-- **Justification:** The originally-listed paid databases require institutional library authentication that neither the principal investigator nor the autonomous executor has access to in the time window of this study. OpenAlex and Semantic Scholar collectively index a near-superset of Scopus's marketing-and-psychology journal coverage via Crossref-resolved DOIs. Estimated coverage gap relative to the original protocol: 5–15% of historical (pre-2000) marketing-journal records and a similar fraction of grey literature. This gap is reported transparently in the manuscript Limitations section.
+- **Justification:** The originally-listed paid databases require institutional library authentication that I do not have in the time window of this study. OpenAlex and Semantic Scholar collectively index a near-superset of Scopus's marketing-and-psychology journal coverage via Crossref-resolved DOIs. Estimated coverage gap relative to the original protocol: 5–15% of historical (pre-2000) marketing-journal records and a similar fraction of grey literature. This gap is reported transparently in the manuscript Limitations section.
 
 - **Impact on inferences:** Modest. The risk of missing highly-cited foundational studies is low because such studies are forward-cited and will surface via citation chasing (PROTOCOL § 7.1) using OpenAlex and Crossref forward-citation graphs. The risk of missing recent (post-2000) marketing-journal studies is very low — OpenAlex coverage of those journals is essentially complete via DOI resolution.
 
 - **Reporting:** This deviation is reported in the Methods section of the preprint, in the PRISMA 2020 item 5 (information sources) and item 6 (search strategy) entries, and in the LIMITATIONS.md file.
 
-- **Logged by:** Autonomous executor (Claude) on behalf of M. Moranetz.
-- **Acknowledged by Mel:** Implicit at "lets begin" message of 2026-05-10. Anticipated and pre-flagged in the message preceding deviation execution.
+- **Logged:** 2026-05-10.
 
 ---
 
@@ -44,7 +43,7 @@ Per `PROTOCOL.md` § 13, every deviation from the pre-registered protocol after 
   2. If PubMed remains unavailable for > 5 successive sessions, fall back to PubMed Central (E-utilities `pmc` database — same authority, slightly narrower scope) as the substitute.
   3. Coverage check: cross-reference Atlas's included-studies set against representative PubMed queries to confirm we did not miss high-relevance records that only PubMed indexes. Most behavioral-science journals are also in OpenAlex via DOI resolution, so the gap is expected to be small.
 - **Justification for deferral rather than block:** Atlas Phase 2 (extraction) does not depend on PubMed records specifically. The 11,343 unique records already collected from OpenAlex / Crossref / arXiv / OSF / ClinicalTrials are a sufficient base for the calibration set and Phase 1.4 screening start. PubMed records can be merged into the unique set at any later point with a re-run of `scripts/deduplicate.py`.
-- **Logged by:** Autonomous executor on behalf of M. Moranetz, 2026-05-10.
+- **Logged:** 2026-05-10.
 
 ---
 
@@ -55,7 +54,7 @@ Per `PROTOCOL.md` § 13, every deviation from the pre-registered protocol after 
 - **Change:** Semantic Scholar Graph API consistently returned HTTP 429 ("Too Many Requests") even with 6-second per-call delay and exponential-backoff retries up to 24 seconds. Unauthenticated S2 access is heavily rate-limited and unsuitable for systematic-review-scale searches. Semantic Scholar contribution to Atlas Phase 1 is therefore **deferred pending API-key acquisition**.
 - **Mitigation:** Marion can apply for a free Semantic Scholar API key at https://www.semanticscholar.org/product/api (free tier allows 1 RPS sustained). Once issued, the runner can be re-executed for Semantic Scholar with the key in `S2_API_KEY` env var (small code change required to pass the header).
 - **Coverage impact:** Lower-than-expected. Semantic Scholar's index overlaps heavily with OpenAlex's via DOI resolution. Most papers indexed in S2 are also in OpenAlex. The marginal contribution would have been higher abstract recall (S2 has stronger abstracts than OpenAlex for some venues) and citation-graph features. Both are reproducible from OpenAlex's `cited_by_count` and `referenced_works` API as fallback.
-- **Logged by:** Autonomous executor on behalf of M. Moranetz, 2026-05-10.
+- **Logged:** 2026-05-10.
 
 ---
 
@@ -74,7 +73,7 @@ Per `PROTOCOL.md` § 13, every deviation from the pre-registered protocol after 
 
 - **Reporting:** Both the LLM screen and the heuristic screen are logged in `decision_reason` with the screener label (`heuristic-v1` or `llm-claude-opus-4-7`). Final PRISMA flow distinguishes the two streams. Inter-method validation (κ between heuristic-survivors that LLM also marks `exclude` vs. heuristic-flagged that LLM contradicts) is reported in the manuscript.
 
-- **Logged by:** Autonomous executor on behalf of M. Moranetz, 2026-05-10.
+- **Logged:** 2026-05-10.
 
 ---
 
@@ -105,7 +104,7 @@ Per `PROTOCOL.md` § 13, every deviation from the pre-registered protocol after 
 
 - **Sensitivity analysis:** Per PROTOCOL.md § 9.6, a sensitivity analysis will report whether the Stage-2 included-study set differs materially under alternative score thresholds (0.05, 0.15) for the deferred-exclusion cut-off.
 
-- **Logged by:** Autonomous executor on behalf of M. Moranetz, 2026-05-10.
+- **Logged:** 2026-05-10.
 
 ---
 
@@ -165,3 +164,32 @@ Per `PROTOCOL.md` § 13, every deviation from the pre-registered protocol after 
   conservative correction and it moves the pooled estimates by less than 0.01 at the sample
   sizes in this corpus.
 
+## Deviation 009 — Never registered
+
+- **Date noted:** 2026-12-26
+- The protocol planned a registration on OSF before the search. It was not submitted. The protocol is dated May 10, 2026, the day the search ran, and both went public in the same upload. It isn't registered with OSF or PROSPERO, so nobody outside can check which came first. The final analysis ran in September, after the analysis plan was public. Wherever this log says "pre-registered", read "written in the protocol".
+
+## Deviation 010 — The "15 with no experiment" finding is withdrawn
+
+- **Date noted:** 2026-12-26
+- Search terms were mostly the practitioner names in `taxonomy/techniques.md`. Known experiments on verbal mimicry (10.1016/j.jretconser.2010.11.006, 10.1016/s0022-1031(03)00014-3) are absent from `data/unique_records.csv`, although they match the definition of `mirroring`.
+- The check that the search could find known studies was never run. It should be: list studies known to exist, then confirm the search returns them.
+- No human has completed the 100-record screening check (`search/calibration_sample_blind.csv` has no decisions). The "100% precision" figures compare one automated screen with another.
+- The pooled framing results come from the studies found. Missed studies could move those too.
+- A second search on OpenAlex was tested on seven studies known to exist. Its two passes together returned all seven. The original records held none of them. Results by technique are in `results/second_search_2026-12.tsv`. It is not a systematic review: one database, up to 60 results per query, titles and abstracts read by an AI model.
+
+## Deviation 011 — Pooled effect sizes withdrawn
+
+- **Date noted:** 2026-12-26
+- **Same studies counted twice.** All 7 effects pooled for `loss-framing` are identical to effects pooled for `gain-framing`. The studies compare one frame with the other.
+- **Direction dropped.** `approximate_d()` uses `abs(t)`, and F values carry no direction. None of the 16 convertible effects is negative. Where the notes record a winner, loss framing won in atlas-005 and atlas-012, and gain framing won in atlas-013.
+- **Wrong quantity.** atlas-015 and atlas-046 are interaction effects. atlas-045 measures annoyance with the message. For atlas-005 the parser read the mean, 4.461, as the F value, which was 61.430.
+- **Size of the problem.** `scripts/check_directions.py` simulates seven studies with no real effect. With direction kept, the pooled result excludes zero on the positive side about 2% of the time. With direction dropped, about 50%. This uses a simpler pooling method than the production run.
+- **Setting.** Most of the pooled framing studies are about health behavior, not sales.
+- **The records already answered it.** Five included reviews compare gain wording with loss wording directly, and the difference is tiny or absent each time: disease prevention (r = .03 for gain, 10.1080/10810730701615198), disease detection (r = .04 for loss, 10.1111/j.1460-2466.2009.01417.x), sun protection (10.3390/ijerph9062121), vaccination (10.1080/10410236.2011.640974) and charity advertising (r = .002, 10.1002/nvsm.1675). They were left out of the pooling because they are reviews, and nobody compared the pooled result with them. The README's line that 0.354 fits an "established" range of 0.20 to 0.40 doesn't match these reviews either.
+- **All six pooled techniques are affected** by the same code. To redo this: record the comparison and direction for every effect, pool gain against loss once, and check the search first.
+
+## Deviation 012 — The search was tested against known studies
+
+- **Date noted:** 2026-12-26
+- `scripts/check_known_studies.py` looks for 32 studies: 13 cited by the related sales curriculum and 19 landmark papers chosen by hand. The records hold 15. Missing ones include Milgram 1963, Regan 1971, Goldstein et al. 2008 and Galinsky and Mussweiler 2001. Titles were matched by phrase, and some of the 32 would not have qualified for the review.

@@ -1,6 +1,6 @@
 # Search Strategy
 
-This document specifies the systematic-review search strategy for the Closing Evidence Atlas. Pre-registered as part of `PROTOCOL.md`. Any modification post Atlas-G0 sign-off is logged in `PROTOCOL_DEVIATIONS.md`.
+This document specifies the systematic-review search strategy for the Closing Evidence Atlas. Set out in `PROTOCOL.md`. Any modification post Atlas-G0 sign-off is logged in `PROTOCOL_DEVIATIONS.md`.
 
 ---
 
@@ -227,7 +227,7 @@ Based on prior reviews in adjacent areas:
 - Title-abstract screen pass rate: estimated 5–10% → 250–900 records to full-text screen.
 - Full-text pass rate: estimated 20–40% → 50–360 included studies.
 
-These are pre-registered estimates. Actual yield will be reported in PRISMA flow.
+These are planned estimates. Actual yield will be reported in PRISMA flow.
 
 ---
 

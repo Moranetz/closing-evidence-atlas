@@ -67,5 +67,5 @@
   <text x="492.0" y="780.0" font-family="-apple-system, system-ui, sans-serif" font-size="11" font-weight="400" fill="#555">(systematic reviews, unable-to-access,</text>
   <text x="492.0" y="796.0" font-family="-apple-system, system-ui, sans-serif" font-size="11" font-weight="400" fill="#555">non-convertible effect-size metrics)</text>
 <line x1="420.0" y1="768.0" x2="478.0" y2="768.0" stroke="#333" stroke-width="1.5" marker-end="url(#arrowhead)"/>
-<text x="410" y="860" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="10" fill="#666">Pre-registered systematic review. PROTOCOL.md committed before data inspection. See PROTOCOL_DEVIATIONS.md for transparent deviation log.</text>
+<text x="410" y="860" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-size="10" fill="#666">Systematic review. See PROTOCOL_DEVIATIONS.md for transparent deviation log.</text>
 </svg>

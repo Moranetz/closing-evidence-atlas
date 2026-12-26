@@ -169,7 +169,7 @@ def render_forest(rows: list[dict], output_path: Path, title: str = "") -> None:
     cap_y = axis_y + 50
     parts.append(
         f'<text x="40" y="{cap_y}" class="caption">'
-        f'Posterior median + 95% credible interval per pre-registered Bayesian random-effects model. '
+        f'Posterior median + 95% credible interval per a Bayesian random-effects model. '
         f'CrI from importance-sampled posterior; pilot k = 2 per technique → wide intervals expected.'
         f'</text>'
     )

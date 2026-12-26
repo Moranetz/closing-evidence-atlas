@@ -1,12 +1,16 @@
 # Limitations
 
-This document is the comprehensive limitations section that will be carried into the final preprint. It covers methodological constraints, scope restrictions, and coverage caveats — all transparently disclosed per the pre-registered protocol.
+> **The pooled results are withdrawn, December 2026.** Do not cite the effect sizes on this page, including gain framing (0.35) and loss framing (0.32). All seven loss-framing effects are the same seven numbers used for gain framing. Those studies compare the two against each other, so both can't win. The code also drops the direction of F and t results, which makes them positive whichever side won. In a simulation with no real effect, that method reported one about half the time. See Deviation 011 and `scripts/check_directions.py`.
+
+> **Correction, December 2026.** Earlier versions said 15 of these 39 techniques had no peer-reviewed experiment. That was wrong. The search mostly used sales-floor names, and researchers use other words. A quick second search found direct tests of three: mirroring ([Jacob et al. 2011](https://doi.org/10.1016/j.jretconser.2010.11.006)), bracketing ([Ames and Mason 2015](https://doi.org/10.1037/pspi0000016), which the first search had found and filed under another technique) and the puppy-dog close ([Levine et al. 2018](https://doi.org/10.1093/jeea/jvx051)). A fourth was tested for trust instead of sales. Three have tests of a related idea. For eight, nothing has turned up yet. This was a read of titles and abstracts in one database, so expect it to change. Details: [results/second_search_2026-12.tsv](https://github.com/Moranetz/closing-evidence-atlas/blob/main/results/second_search_2026-12.tsv).
+
+This document is the comprehensive limitations section that will be carried into the final preprint. It covers methodological constraints, scope restrictions, and coverage caveats — all transparently disclosed per the protocol.
 
 ## 1. Coverage limitations
 
 ### 1.1 Public-databases-only restriction (Deviation 001)
 
-The pre-registered protocol listed 9 databases. Lack of institutional subscription access required restricting primary execution to publicly accessible APIs: PubMed (NLM E-utilities), OpenAlex Works API, Semantic Scholar Graph API, Crossref REST API, arXiv API, OSF Registrations, AEA RCT Registry (web), ClinicalTrials.gov API.
+The protocol listed 9 databases. Lack of institutional subscription access required restricting primary execution to publicly accessible APIs: PubMed (NLM E-utilities), OpenAlex Works API, Semantic Scholar Graph API, Crossref REST API, arXiv API, OSF Registrations, AEA RCT Registry (web), ClinicalTrials.gov API.
 
 **Databases dropped from primary execution:** Scopus, Web of Science (SSCI), PsycInfo (APA), ABI/INFORM Complete, EBSCO Business Source Complete, ProQuest Dissertations and Theses full-text.
 
@@ -16,7 +20,7 @@ The pre-registered protocol listed 9 databases. Lack of institutional subscripti
 
 ### 1.2 English-language-only
 
-Studies published in languages other than English were excluded per pre-registered eligibility criterion § 4.7. This biases the corpus toward anglosphere persuasion research. Cross-cultural and non-anglosphere closing-research is underrepresented.
+Studies published in languages other than English were excluded per planned eligibility criterion § 4.7. This biases the corpus toward anglosphere persuasion research. Cross-cultural and non-anglosphere closing-research is underrepresented.
 
 ### 1.3 Time horizon 1970–present
 
@@ -30,7 +34,7 @@ The Atlas analyzes peer-reviewed empirical literature. It does not analyze propr
 
 ### 2.1 Solo-author screening with LLM-assisted re-screen (Deviation 003-adjacent)
 
-The Cochrane / Campbell standard methodology requires two independent screeners. This project used a single human reviewer (Marion Moranetz) plus LLM-assisted individualized screening (Claude Opus 4.7) against the pre-registered inclusion criteria. The two streams of decisions are tracked separately in the `screener` field of `search/screening_stage1.csv`.
+The Cochrane / Campbell standard methodology requires two independent screeners. This project used a single human reviewer (Marion Moranetz) plus LLM-assisted individualized screening (Claude Opus 4.7) against the planned inclusion criteria. The two streams of decisions are tracked separately in the `screener` field of `search/screening_stage1.csv`.
 
 **Mitigation:** A 100-record stratified-random calibration set is available for inter-rater κ verification at any time. The acceptance threshold is κ ≥ 0.70 per PROTOCOL.md § 13.1. Run `scripts/compute_kappa.py` after a human screener has independently classified `search/calibration_sample_blind.csv`.
 
@@ -108,7 +112,7 @@ The 15 techniques with zero Stage-1 includes (DESERT category) are conservativel
 
 ### 4.3 Open-access accessibility for Phase 2 (Phase 1.5 accessibility report)
 
-Of the 572 Stage-1 includes, 141 (25%) have a retrievable open-access PDF URL via Unpaywall and are accessible for autonomous Phase 2 extraction without external credentials. The remaining 431 records (75%) require either (a) institutional library access by Marion, (b) author-correspondence, or (c) extraction from title + abstract metadata only with documented coverage caveat. See `results/phase15_accessibility_report.md`.
+Of the 572 Stage-1 includes, 141 (25%) have a retrievable open-access PDF URL via Unpaywall and are accessible for Phase 2 extraction without external credentials. The remaining 431 records (75%) require either (a) institutional library access by Marion, (b) author-correspondence, or (c) extraction from title + abstract metadata only with documented coverage caveat. See `results/phase15_accessibility_report.md`.
 
 ## 5. What the Atlas is not
 
