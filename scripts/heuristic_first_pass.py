@@ -18,7 +18,7 @@ auto-excluded; they flow to LLM screening.
 Outputs decisions to `decision`, `decision_reason`, `screener=heuristic-v1`,
 `decision_date` on the master `search/screening_stage1.csv`.
 
-Stdlib only. Pre-registered as Deviation 004 in PROTOCOL_DEVIATIONS.md.
+Stdlib only. Recorded as Deviation 004 in PROTOCOL_DEVIATIONS.md.
 """
 
 from __future__ import annotations

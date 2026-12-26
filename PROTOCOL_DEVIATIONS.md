@@ -1,6 +1,6 @@
 # Protocol Deviations Log
 
-Per `PROTOCOL.md` § 13, every deviation from the pre-registered protocol after Atlas-G0 sign-off is recorded here with date, section, change, and justification. All deviations are reported transparently in the final preprint per PRISMA 2020 item 24c.
+Per `PROTOCOL.md` § 13, every deviation from the planned protocol after Atlas-G0 sign-off is recorded here with date, section, change, and justification. All deviations are reported transparently in the final preprint per PRISMA 2020 item 24c.
 
 ---
 
@@ -116,14 +116,14 @@ Per `PROTOCOL.md` § 13, every deviation from the pre-registered protocol after 
   using NumPyro's NUTS sampler rather than `brms` on the `cmdstanr` backend.
 - **What is unchanged:** the model, the priors, the seed (20260510), the chain count (4),
   the iteration count (4000 with 2000 warmup) and the target acceptance (0.99) are exactly as
-  pre-registered. Both engines are adaptive Hamiltonian Monte Carlo with the No-U-Turn
+  planned. Both engines are adaptive Hamiltonian Monte Carlo with the No-U-Turn
   criterion, so inference is equivalent up to Monte Carlo error.
 - **Reason:** R, brms and cmdstanr were not installable in the analysis environment within the
-  run window. Blocking the pre-registered analysis indefinitely on a toolchain install was
+  run window. Blocking the planned analysis indefinitely on a toolchain install was
   judged worse than a documented engine substitution.
 - **Additional implementation note:** `theta` is sampled in a non-centred parameterisation.
   This is a reparameterisation of the identical model, undertaken to avoid the funnel geometry
-  that produces divergent transitions in hierarchical models at small k. The pre-registered
+  that produces divergent transitions in hierarchical models at small k. The planned
   escape hatch in § 3 explicitly permits reparameterisation on non-convergence. In the event
   every fit converged on the first attempt with zero divergences, so the escape hatch was not
   needed to reach convergence, only used pre-emptively.

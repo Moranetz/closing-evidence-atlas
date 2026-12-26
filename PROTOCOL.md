@@ -1,16 +1,14 @@
-# Closing Evidence Atlas — Pre-Registered Systematic Review and Bayesian Meta-Analysis Protocol
+# Closing Evidence Atlas: review plan
 
-**Title:** A pre-registered systematic review and Bayesian meta-analysis of empirically tested sales-closing techniques.
+**Title:** A systematic review and Bayesian meta-analysis of empirically tested sales-closing techniques.
 
 **Authors:** Marion Moranetz (sole author, this draft).
 
-**Date drafted:** 2026-05-10. **Status:** Pre-registration draft v0.2 (after Deviation 001 — public-databases-only restriction; see `PROTOCOL_DEVIATIONS.md`). Not posted to OSF.
+**Date drafted:** 2026-05-10. **Status:** Draft v0.2 (after Deviation 001 — public-databases-only restriction; see `PROTOCOL_DEVIATIONS.md`). Not posted to OSF.
 
-**Intended registration platform:** OSF Registries (https://osf.io/registries) — Standard Pre-Registration template.
+**Conformance:** PRISMA 2020 reporting guideline.
 
-**Conformance:** PRISMA 2020 reporting guideline; PROSPERO eligibility (will register on PROSPERO concurrent with OSF).
-
-**Note added December 2026.** The protocol is dated May 10, 2026, the day the search ran, and both went public in the same upload. It isn't registered with OSF or PROSPERO, so nobody outside can check which came first. The final analysis ran in September, after the analysis plan was public.
+**Note added December 2026.** The protocol is dated May 10, 2026, the day the search ran, and both went public in the same upload. It isn't registered with OSF or PROSPERO, so nobody outside can check which came first. I have taken the words "pre-registered" out of the text below where they described this study. The methods are unchanged. The final analysis ran in September, after the analysis plan was public.
 
 ---
 
@@ -20,7 +18,7 @@ Sales closing is a high-stakes commercial behavior that has been the subject of 
 
 These techniques are taught with high confidence in commercial training programs but the underlying empirical foundation has never been comprehensively audited. The few existing reviews (Schwepker 2003; Roman & Iacobucci 2010; Sherer 2013) are scoped to single sub-domains (e.g., ethical persuasion, retail, telesales) and pre-date both modern meta-analytic standards and the open-science reform movement (Simonsohn et al. 2014; Munafò et al. 2017).
 
-This pre-registered review will:
+This review will:
 
 1. Catalog every named sales-closing technique appearing in the practitioner literature (the **taxonomy step**).
 2. Identify all empirical studies (randomized, quasi-experimental, observational, field-experimental) testing the effect of any cataloged technique on a closing-relevant outcome.
@@ -36,7 +34,7 @@ This pre-registered review will:
 
 **Primary RQ-1.** Among named sales-closing techniques described in the practitioner literature, which have credible empirical support — defined as: at least one preregistered or independently replicated study with a standardized effect size whose 95% credible interval excludes zero in the practitioner-claimed direction?
 
-**Primary RQ-2.** When effects are pooled via random-effects meta-analysis with weakly-informative priors, what is the posterior distribution of the population effect for each technique? Which techniques have posterior medians and 95% credible intervals that survive a pre-registered robustness multiverse?
+**Primary RQ-2.** When effects are pooled via random-effects meta-analysis with weakly-informative priors, what is the posterior distribution of the population effect for each technique? Which techniques have posterior medians and 95% credible intervals that survive a planned robustness multiverse?
 
 **Secondary RQ-3.** What contextual moderators (B2B vs. B2C; transactional vs. consultative; in-person vs. phone vs. digital; cultural region; immediate vs. delayed close) systematically modify technique efficacy?
 
@@ -48,7 +46,7 @@ This pre-registered review will:
 
 ## 3 · Hypotheses
 
-This is fundamentally a **descriptive** project — its purpose is to characterize the empirical foundation of a literature, not to test a specific causal claim. We therefore pre-register **directional priors** rather than directional hypotheses, with one exception (H1).
+This is fundamentally a **descriptive** project — its purpose is to characterize the empirical foundation of a literature, not to test a specific causal claim. We therefore write down **directional priors** rather than directional hypotheses, with one exception (H1).
 
 **H1 (registered prediction).** A majority (≥ 50%) of named sales-closing techniques in the practitioner literature will have **zero** randomized or quasi-experimental studies satisfying our inclusion criteria. Pre-specified rationale: prior coverage estimates from adjacent fields (Roman & Iacobucci 2010; Schwepker 2003) suggest the empirical literature is dominated by a small subset of well-studied techniques (e.g., reciprocity, scarcity, social proof) while the long tail of named techniques rests on practitioner anecdote.
 
@@ -307,7 +305,7 @@ The principal investigator notes the following anticipated deviations from canon
 
 **11.3 Pre-2000 effect-size reconstruction.** Older papers may report only F-statistics and degrees of freedom. Reconstruction follows Borenstein et al. (2009). Where reconstruction is ambiguous, the study is excluded from quantitative pooling.
 
-**11.4 Newly identified techniques during extraction.** If extraction surfaces a technique not in our pre-registered taxonomy, we (a) add it to the taxonomy, (b) flag it in the deviation log, (c) include it in the meta-analysis, (d) report it explicitly as a post-hoc inclusion.
+**11.4 Newly identified techniques during extraction.** If extraction surfaces a technique not in our planned taxonomy, we (a) add it to the taxonomy, (b) flag it in the deviation log, (c) include it in the meta-analysis, (d) report it explicitly as a post-hoc inclusion.
 
 ---
 
@@ -327,7 +325,7 @@ The principal investigator notes the following anticipated deviations from canon
 
 ---
 
-## 13 · Pre-registered deviation log policy
+## 13 · Deviation log policy
 
 This protocol is version-controlled in git. Any change after Atlas-G0 sign-off is logged in `PROTOCOL_DEVIATIONS.md` with: date, section affected, change, justification. All deviations are reported in the final preprint per PRISMA 2020 item 24c.
 

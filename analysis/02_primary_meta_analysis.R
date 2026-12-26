@@ -62,7 +62,7 @@ dir.create(RESULTS_DIR, showWarnings = FALSE, recursive = TRUE)
 dir.create(FIGURES_DIR, showWarnings = FALSE, recursive = TRUE)
 
 # -----------------------------------------------------------------------------
-# Pre-registered model specifications
+# Planned model specifications
 # -----------------------------------------------------------------------------
 # Per PROTOCOL § 9.2 — weakly-informative priors on Hedges' g and log-OR scales.
 
@@ -97,7 +97,7 @@ fit_one <- function(technique_id, effects_df, prior_set, outcome_scale = "g") {
   technique_df <- effects_df %>% filter(technique_taxonomy_id == technique_id)
   n_studies <- nrow(technique_df)
   if (n_studies < 5) {
-    warning(sprintf("Technique '%s' has only %d studies; below pre-registered threshold of 5. Skipping.", technique_id, n_studies))
+    warning(sprintf("Technique '%s' has only %d studies; below the planned threshold of 5. Skipping.", technique_id, n_studies))
     return(NULL)
   }
 

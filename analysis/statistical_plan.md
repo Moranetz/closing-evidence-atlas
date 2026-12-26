@@ -1,6 +1,6 @@
 # Statistical Analysis Plan
 
-Pre-registered statistical analysis plan for the Closing Evidence Atlas. Companion to `PROTOCOL.md` § 9. Any modifications post Atlas-G0 sign-off go through the deviation log.
+Analysis plan for the Closing Evidence Atlas. It isn't registered anywhere outside this repository. Companion to `PROTOCOL.md` § 9. Any modifications post Atlas-G0 sign-off go through the deviation log.
 
 ---
 
@@ -127,7 +127,7 @@ Each moderator analysis reports:
 - Posterior median and 95% CrI for the moderator coefficient.
 - Posterior probability of the coefficient being in the hypothesized direction (where applicable).
 
-Multiple moderators are *not* combined into a joint model except in pre-registered exploratory analyses (flagged in deviation log).
+Multiple moderators are *not* combined into a joint model except in planned exploratory analyses (flagged in deviation log).
 
 ---
 
@@ -182,7 +182,7 @@ Specification-curve plot shows median and 90% interval ordered by magnitude, wit
 
 A technique survives the multiverse if **≥ 80% of specifications produce a posterior 95% CrI on `mu` that excludes zero in the practitioner-claimed direction**.
 
-The threshold is pre-registered. Sensitivity to the threshold (60%, 70%, 90%) is reported alongside primary.
+The threshold was fixed in this plan. Sensitivity to the threshold (60%, 70%, 90%) is reported alongside primary.
 
 ---
 
