@@ -1,18 +1,24 @@
 # closing-evidence-atlas
 
-I went looking for real experiments behind 39 sales-closing techniques. My first answer was wrong. This is the list, the search, the code and a log of each mistake.
+An empty search can be a fact about your vocabulary.
+
+Salespeople call it mirroring. Researchers call it verbal mimicry, and they had already run the experiment. I searched for 39 closing techniques using the sales names, collected 11,785 records, and reported that 15 had never been tested. At least three had. One of those papers was in my records the whole time, filed under a different technique.
+
+The numbers failed separately. My code dropped the minus signs, so a technique that backfired counted as one that worked. Fed made-up studies with no effect in them, it found one about half the time. Those results are withdrawn, and the scripts that expose both problems are here to run.
+
+When I finally tested the search on 32 studies I knew existed, it had 15. "Sweetening the Till", a 2002 paper, was one it missed. Eight techniques still have nothing beside them, and I can't tell you whether nobody tested them or I still don't know what the tests are called.
 
 **Don't cite any number from the 2026 results.** The pooled effect sizes are withdrawn, and so is the claim that 15 techniques had never been tested.
 
 ## What went wrong
 
-**I searched in the wrong language.** I used the names salespeople use. Researchers call mirroring "verbal mimicry", so its experiments never came up. A second search found direct tests of mirroring ([Jacob et al. 2011](https://doi.org/10.1016/j.jretconser.2010.11.006)), bracketing ([Ames and Mason 2015](https://doi.org/10.1037/pspi0000016)) and the puppy-dog close ([Levine et al. 2018](https://doi.org/10.1093/jeea/jvx051)). The bracketing paper had been in my records all along, filed under another technique.
+**I searched in the wrong language.** A second search found direct tests of mirroring ([Jacob et al. 2011](https://doi.org/10.1016/j.jretconser.2010.11.006)), bracketing ([Ames and Mason 2015](https://doi.org/10.1037/pspi0000016)) and the puppy-dog close ([Levine et al. 2018](https://doi.org/10.1093/jeea/jvx051)). The bracketing paper was the misfiled one.
 
 **I counted the same studies twice.** All seven effects behind "loss framing works" are also behind "gain framing works". Those studies compare one with the other, so both can't win. Five reviews already in my records had compared them directly and found almost no difference.
 
-**My code threw away the direction.** It turned every result positive, whichever side won. I tested that on made-up studies with no effect in them, and it found an effect about half the time.
+**My code threw away the direction.** It turned every result positive, whichever side won.
 
-**I checked the search last.** I should have started with studies I knew existed and confirmed the search could find them. When I finally did, it had 15 of 32.
+**I checked the search last.** I should have started with studies I knew existed and confirmed the search could find them.
 
 Every change is dated in [PROTOCOL_DEVIATIONS.md](PROTOCOL_DEVIATIONS.md). Two scripts let you see the problems yourself:
 
