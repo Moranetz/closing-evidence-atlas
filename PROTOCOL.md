@@ -335,7 +335,7 @@ The protocol is binding once signed off. Changes after extraction begins are *st
 
 ## 14 · Conflicts of interest
 
-The principal investigator (M. Moranetz) is concurrently applying for sales-adjacent commercial roles. This is disclosed. The investigator commits to:
+When this protocol was written, the principal investigator (M. Moranetz) was applying for sales-adjacent commercial roles. That ended before December 2026. The investigator committed to:
 - Not selectively highlighting techniques that support a personal sales narrative.
 - Reporting null results, fragile-survivor results, and shrinkage-under-bias-adjustment results with equal prominence.
 - Allowing the data to determine the survivor list.
