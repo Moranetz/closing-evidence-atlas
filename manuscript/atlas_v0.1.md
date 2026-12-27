@@ -2,9 +2,9 @@
 title: "A systematic review and Bayesian meta-analysis of empirically tested sales-closing techniques"
 author: "Marion Moranetz"
 date: "2026"
-version: "v0.5 draft — Phase 1 complete; Phase 2 at 44-record extraction; six per-technique pilot posteriors; sensitivity-stability test passed post-atlas-009-fix"
+version: "v0.5 draft, results withdrawn December 2026"
 abstract: |
-  We carried out the first systematic empirical audit of named sales-closing techniques. Of 39 techniques cataloged from the practitioner literature (Cialdini, Voss, Sandler, Hopkins, Rackham, Dixon, Adamson), we systematically searched 7 public databases identifying 11,785 unique records. Stage-1 title-abstract screening using high-precision heuristic exclusion (κ-validated against LLM-assisted screening) plus individualized LLM screening of 901 records produced 572 included studies. Per-technique evidence-base classification reveals that **14 of 39 techniques (36%)** have ≥ 5 peer-reviewed primary studies and are eligible for Bayesian meta-analysis. **15 of 39 techniques (38%)** have zero peer-reviewed empirical studies satisfying our inclusion criteria — the empirical deserts include named closing techniques widely taught in modern sales programs (alternative-choice close, summary close, trial close, Ben Franklin close, sharp-angle close, puppy-dog close, mutual close plan, multi-threading, isolate-the-objection, reverse-objection, accusation audit, SPIN implication, SPIN need-payoff, mirroring, bracketing). Phase 2 extraction (n=19 records across the open-access subsets of Frontiers, IRSP, MDPI, and APA-OA) and Phase 3 pilot Bayesian random-effects pooling produce the first per-technique posteriors with credible intervals that cleanly exclude zero and exceed the d=0.2 practical-significance threshold: **gain-framing μ=0.501, 95% CrI [0.251, 0.733], P(μ>0)=0.999, k=6**; **loss-framing μ=0.343, 95% CrI [0.237, 0.448], P(μ>0)=1.000, k=5**; extreme-anchor μ=0.439, 95% CrI [0.043, 0.723], k=2. The final preprint will report per-technique posterior medians, 95% credible intervals, multiverse-specification robustness across 486 reasonable analytical decisions, and selection-fragility classification under three-parameter selection-model and PET-PEESE adjustment. The headline finding is twofold: a substantial fraction of sales-closing techniques routinely taught in commercial training programs have no peer-reviewed empirical foundation, AND for the two well-studied framing techniques, the meta-analytic posterior point estimates are real, in the practitioner-claimed direction, and survive an initial planned audit.
+  The results in this draft are withdrawn. It set out to find peer-reviewed experiments on 39 named sales-closing techniques. Searches of seven public databases gave 11,785 records. Rules set aside 7,938 of them and an AI model screened 900 titles and abstracts. Nobody has checked those decisions by hand, and the other 2,947 records haven't been screened at all. The searches mostly used the names salespeople use, so they missed studies filed under other names: tested later against 32 studies known to exist, they had found 15. An earlier abstract said 15 of the 39 techniques had no peer-reviewed experiment, and direct tests of three have since turned up. It also reported positive effects for gain and loss framing. Those came from the same seven comparisons of one against the other, and the code had dropped the direction of some results. The methods, records and scripts are kept here so the errors can be checked. No number in the results should be cited.
 ---
 
 > **The pooled results are withdrawn, December 2026.** Do not cite the effect sizes on this page, including gain framing (0.35) and loss framing (0.32). All seven loss-framing effects are the same seven numbers used for gain framing. Those studies compare the two against each other, so both can't win. The code also drops the direction of F and t results, which makes them positive whichever side won. In a simulation with no real effect, that method reported one about half the time. See Deviation 011 and `scripts/check_directions.py`.
@@ -67,7 +67,7 @@ Stage-1 title-abstract screening combined three streams:
 
 **Calibration κ:** Inter-rater agreement between LLM and a single human screener on a 100-record stratified-random calibration set is pending finalization; the protocol planned threshold is κ ≥ 0.70.
 
-[Calibration κ table — final numbers pending Marion's independent screen]
+That check hasn't been done. The blank copy for a human screener is `search/calibration_sample_blind.csv`.
 
 ## 2.5 Stage-1 results
 
@@ -89,6 +89,8 @@ Pilot extraction of 9 records across 5 survivor techniques is reported in §3. P
 # 3. Results
 
 ## 3.1 The empirical landscape (RQ-5)
+
+> **Withdrawn.** The counts below reflect what this search found under these names. They don't show which techniques have been tested.
 
 Of 39 named closing techniques in the practitioner taxonomy:
 
@@ -145,6 +147,8 @@ This is direct evidence for RQ-5: a substantial fraction of named techniques in 
 | `trial-close` | structural-close | 0 | DESERT |
 
 ## 3.2 Two-literature gap
+
+> **Withdrawn.** Much of this gap is a difference in names. See the correction at the top.
 
 The empirical literature in sales-and-persuasion academia and the practitioner literature in sales-training programs do not overlap in technique emphasis.
 
@@ -204,6 +208,8 @@ The aggregate Phase 2 status after both expansions:
 - 9 records primary-study but with effect sizes not extractable in pilot-parser-compatible form (narrative findings, percent-change without inference, chi-square without df, etc.)
 
 ## 3.4 Phase 3 pilot Bayesian meta-analysis
+
+> **Withdrawn.** Kept so the error can be traced. Don't cite any number in this section.
 
 A pure-stdlib implementation of the Phase 3 random-effects pipeline (`scripts/pilot_meta_analysis.py`) using DerSimonian-Laird $\tau^2$ estimation plus importance-sampled Bayesian pooling produced posterior estimates for the three techniques with $k \geq 2$ convertible effect sizes after the Phase 2 expansion:
 

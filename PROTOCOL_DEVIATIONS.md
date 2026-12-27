@@ -52,7 +52,7 @@ Per `PROTOCOL.md` § 13, every deviation from the planned protocol after Atlas-G
 - **Date:** 2026-05-10
 - **Section affected:** PROTOCOL.md § 5; search/strategy.md § 6.
 - **Change:** Semantic Scholar Graph API consistently returned HTTP 429 ("Too Many Requests") even with 6-second per-call delay and exponential-backoff retries up to 24 seconds. Unauthenticated S2 access is heavily rate-limited and unsuitable for systematic-review-scale searches. Semantic Scholar contribution to Atlas Phase 1 is therefore **deferred pending API-key acquisition**.
-- **Mitigation:** Marion can apply for a free Semantic Scholar API key at https://www.semanticscholar.org/product/api (free tier allows 1 RPS sustained). Once issued, the runner can be re-executed for Semantic Scholar with the key in `S2_API_KEY` env var (small code change required to pass the header).
+- **Mitigation:** A free Semantic Scholar API key is available at https://www.semanticscholar.org/product/api (free tier allows 1 RPS sustained). Once issued, the runner can be re-executed for Semantic Scholar with the key in `S2_API_KEY` env var (small code change required to pass the header).
 - **Coverage impact:** Lower-than-expected. Semantic Scholar's index overlaps heavily with OpenAlex's via DOI resolution. Most papers indexed in S2 are also in OpenAlex. The marginal contribution would have been higher abstract recall (S2 has stronger abstracts than OpenAlex for some venues) and citation-graph features. Both are reproducible from OpenAlex's `cited_by_count` and `referenced_works` API as fallback.
 - **Logged:** 2026-05-10.
 
@@ -195,3 +195,10 @@ Per `PROTOCOL.md` § 13, every deviation from the planned protocol after Atlas-G
 - `scripts/check_known_studies.py` looks for 32 studies: 13 cited by the related sales curriculum and 19 landmark papers chosen by hand. The records hold 15. Missing ones include Milgram 1963, Regan 1971, Goldstein et al. 2008 and Galinsky and Mussweiler 2001. Titles were matched by phrase, and some of the 32 would not have qualified for the review.
 
 - **December 26, 2026, small corrections.** The AI model screened 900 records. Earlier versions said 901, but `search/screening_stage1.csv` holds 900, so its total of classified records is 8,838 and not 8,839. The older draft and flow diagram still show the old counts. The chart in `figures/forest_pilot.svg` now says on its face that its results are withdrawn.
+
+## Deviation 013 — Screening was incomplete and unchecked
+
+- **Date noted:** 2026-12-27
+- 2,947 of 11,785 records have no decision in `search/screening_stage1.csv`. The draft's table listed them as pending, but the abstract and summary didn't say so. Some are relevant, including a 2011 foot-in-the-door experiment (10.1016/j.tate.2011.04.007).
+- `LIMITATIONS.md` said a human reviewer had taken part. The file has no decision by a person, and the 100-record human check was never done. Both pages now say so.
+- The draft's abstract still led with the withdrawn results until today. It has been rewritten.

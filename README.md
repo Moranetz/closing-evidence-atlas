@@ -41,12 +41,12 @@ python3 scripts/check_known_studies.py   # known studies the search missed
 ## What you can use
 
 - [The 39 techniques](taxonomy/techniques.md), with who teaches each one and how it's supposed to work.
-- [The search records](search/): 11,785 papers from seven public databases, with the reason each was kept or dropped.
+- [The search records](search/): 11,785 papers from seven public databases, with the reason each screened one was kept or dropped.
 - [The screening rules](search/inclusion_criteria.md), if you want to run a better version.
 
 ## How it was done
 
-The search ran on May 10, 2026 across PubMed, OpenAlex, Crossref, Semantic Scholar, arXiv, OSF Registrations and ClinicalTrials.gov. Simple rules dropped the obvious misses, and 6,710 low-scoring records were set aside without being read one by one. An AI model screened 900 titles and abstracts. That left 572 papers. No person has checked a sample of its decisions yet, so treat them as unverified.
+The search ran on May 10, 2026 across PubMed, OpenAlex, Crossref, Semantic Scholar, arXiv, OSF Registrations and ClinicalTrials.gov. Simple rules dropped the obvious misses, and 6,710 low-scoring records were set aside without being read one by one. An AI model screened 900 titles and abstracts and kept 572. No person has checked a sample of its decisions yet, so treat them as unverified. The last 2,947 records, a quarter of the total, were never screened. The first one in the file is a foot-in-the-door experiment.
 
 I didn't register the plan anywhere, and earlier versions of this page wrongly said "pre-registered". I also didn't search the paid databases (Scopus, Web of Science, PsycInfo) or papers in other languages. More in [LIMITATIONS.md](LIMITATIONS.md).
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compute Cohen's κ between the LLM-screened calibration_sample.csv and
-Marion's human-screened calibration_sample_marion.csv.
+the human-screened calibration_sample_marion.csv, which doesn't exist yet.
 
 Two-rater agreement on the categorical `decision` column with categories
 {include, exclude, uncertain}.

@@ -32,9 +32,9 @@ The Atlas analyzes peer-reviewed empirical literature. It does not analyze propr
 
 ## 2. Screening limitations
 
-### 2.1 Solo-author screening with LLM-assisted re-screen (Deviation 003-adjacent)
+### 2.1 No person has checked the screening
 
-The Cochrane / Campbell standard methodology requires two independent screeners. This project used a single human reviewer (Marion Moranetz) plus LLM-assisted individualized screening (Claude Opus 4.7) against the planned inclusion criteria. The two streams of decisions are tracked separately in the `screener` field of `search/screening_stage1.csv`.
+The Cochrane / Campbell standard methodology requires two independent screeners. This project had none. Rules excluded 7,938 records and an AI model (Claude Opus 4.7) decided on 900. The remaining 2,947, a quarter of the total, haven't been screened, and some of them are plainly relevant. The `screener` column of `search/screening_stage1.csv` shows who or what decided each record. Earlier versions of this page said a human reviewer had taken part. The file has no decision by one.
 
 **Mitigation:** A 100-record stratified-random calibration set is available for inter-rater κ verification at any time. The acceptance threshold is κ ≥ 0.70 per PROTOCOL.md § 13.1. Run `scripts/compute_kappa.py` after a human screener has independently classified `search/calibration_sample_blind.csv`.
 

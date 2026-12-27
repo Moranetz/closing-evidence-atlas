@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-Create a blinded copy of calibration_sample.csv for Marion's independent
-screening. Same 100 records, empty decision columns.
+Create a blinded copy of calibration_sample.csv for a person to screen
+independently. Same 100 records, empty decision columns.
 
-After Marion screens, her file is named calibration_sample_marion.csv and
-sits alongside the LLM-screened calibration_sample.csv. Then
+Once that's done, save it as calibration_sample_marion.csv,
+alongside the LLM-screened calibration_sample.csv. Then
 `scripts/compute_kappa.py` computes Cohen's κ between the two.
 
 Stdlib only.
