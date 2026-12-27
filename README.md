@@ -46,7 +46,7 @@ python3 scripts/check_known_studies.py   # known studies the search missed
 
 ## How it was done
 
-The search ran on May 10, 2026 across PubMed, OpenAlex, Crossref, Semantic Scholar, arXiv, OSF Registrations and ClinicalTrials.gov. Simple rules dropped the obvious misses, and 6,710 low-scoring records were set aside without being read one by one. An AI model screened 901 titles and abstracts. That left 572 papers. No person has checked a sample of its decisions yet, so treat them as unverified.
+The search ran on May 10, 2026 across PubMed, OpenAlex, Crossref, Semantic Scholar, arXiv, OSF Registrations and ClinicalTrials.gov. Simple rules dropped the obvious misses, and 6,710 low-scoring records were set aside without being read one by one. An AI model screened 900 titles and abstracts. That left 572 papers. No person has checked a sample of its decisions yet, so treat them as unverified.
 
 I didn't register the plan anywhere, and earlier versions of this page wrongly said "pre-registered". I also didn't search the paid databases (Scopus, Web of Science, PsycInfo) or papers in other languages. More in [LIMITATIONS.md](LIMITATIONS.md).
 

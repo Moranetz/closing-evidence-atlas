@@ -193,3 +193,5 @@ Per `PROTOCOL.md` § 13, every deviation from the planned protocol after Atlas-G
 
 - **Date noted:** 2026-12-26
 - `scripts/check_known_studies.py` looks for 32 studies: 13 cited by the related sales curriculum and 19 landmark papers chosen by hand. The records hold 15. Missing ones include Milgram 1963, Regan 1971, Goldstein et al. 2008 and Galinsky and Mussweiler 2001. Titles were matched by phrase, and some of the 32 would not have qualified for the review.
+
+- **December 26, 2026, small corrections.** The AI model screened 900 records. Earlier versions said 901, but `search/screening_stage1.csv` holds 900, so its total of classified records is 8,838 and not 8,839. The older draft and flow diagram still show the old counts. The chart in `figures/forest_pilot.svg` now says on its face that its results are withdrawn.

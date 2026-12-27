@@ -106,9 +106,9 @@ The 572 Stage-1 included records are records whose **title and abstract** sugges
 
 After Stage-3 Bayesian meta-analysis + multiverse + publication-bias adjustment, the survivor list is typically further reduced. Final survivors are reported in the preprint, not in this Stage-1 document.
 
-### 4.2 The DESERT classification is conservative
+### 4.2 "No studies found" was a fault in the search
 
-The 15 techniques with zero Stage-1 includes (DESERT category) are conservatively classified based on public-databases-only search. Some DESERT techniques may have evidence in Scopus / Web of Science / PsycInfo, and some may have evidence under a different name (e.g., the "summary close" might be tested under "summary message" or "summary statement of need-payoff"). Phase 2 will attempt forward-citation chasing on the meta-analyses and practitioner-cited papers to find any unindexed studies.
+The first search found nothing for 15 techniques, and an earlier version of this section called that count conservative. It wasn't. A second search found direct tests of three, and one of those papers was already in the records under another technique. Eight still have nothing beside them. Some may have been tested under a name I haven't searched for, or in a paid database (Scopus, Web of Science, PsycInfo).
 
 ### 4.3 Open-access accessibility for Phase 2 (Phase 1.5 accessibility report)
 

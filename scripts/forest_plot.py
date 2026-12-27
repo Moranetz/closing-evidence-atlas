@@ -57,7 +57,7 @@ def render_forest(rows: list[dict], output_path: Path, title: str = "") -> None:
     # Plot dimensions
     width = 880
     row_h = 56
-    margin_top = 90 if title else 60
+    margin_top = 110 if title else 80
     margin_bottom = 90
     plot_x_label = 280
     plot_x_data = 320
@@ -88,10 +88,15 @@ def render_forest(rows: list[dict], output_path: Path, title: str = "") -> None:
                  '.ci{stroke:#2c5282;stroke-width:2}'
                  '.point{fill:#2c5282;stroke:#fff;stroke-width:1.5}'
                  '.caption{font-size:11px;fill:#666}'
+                 '.withdrawn{font-size:13px;font-weight:700;fill:#b3261e}'
                  '</style>')
 
     if title:
         parts.append(f'<text x="40" y="34" class="title">{title}</text>')
+
+    # These results are withdrawn, so the picture has to say so wherever it is copied to.
+    parts.append('<text x="40" y="54" class="withdrawn">WITHDRAWN, December 2026. Do not cite. '
+                 'The code dropped the direction of results, and gain and loss share studies.</text>')
 
     # Column headers
     header_y = margin_top - 20
@@ -175,7 +180,6 @@ def render_forest(rows: list[dict], output_path: Path, title: str = "") -> None:
     )
     parts.append(
         f'<text x="40" y="{cap_y + 16}" class="caption">'
-        f'Final Phase-3 forest plot will use brms-Stan inference with k = 20-100 per technique. '
         f'Reference line at μ = 0 (no effect).'
         f'</text>'
     )
